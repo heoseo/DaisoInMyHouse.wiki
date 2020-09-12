@@ -37,3 +37,21 @@
     git reset --hard origin/master
 
     git pull origin master
+
+***
+
+- 마스터 브랜치에서 kim 브랜치 merge 중 충돌
+
+    MERGING뜸
+
+    =>
+
+    충돌난 부분 해결하고
+
+    =>
+
+    git add .
+
+    git commit -m "어쩌구"
+
+    git merge kim
